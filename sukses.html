@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukses - Sembako Rani</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .success-card {
+            text-align: center;
+            padding: 60px 40px;
+            background: white;
+            border-radius: 48px;
+            margin: 50px 0;
+        }
+        .success-icon { font-size: 5rem; color: #2F7336; margin-bottom: 20px; }
+        .btn-group { display: flex; gap: 20px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+        .btn-sukses { background: #2F7336; color: white; padding: 12px 28px; border-radius: 40px; text-decoration: none; font-weight: bold; display: inline-flex; align-items: center; gap: 10px; }
+        .btn-sukses-outline { background: #f5a623; color: #1e3a2f; }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo"><h1>Sembako Rani</h1><p>Toko Keluarga Terpercaya</p></div>
+            <nav class="nav-menu">
+                <a href="beranda.html"><i class="fas fa-home"></i> Beranda</a>
+                <a href="produk.html"><i class="fas fa-box-open"></i> Produk</a>
+                <a href="keranjang.html"><i class="fas fa-shopping-cart"></i> Keranjang</a>
+                <a href="pesanan.html"><i class="fas fa-clipboard-list"></i> Pesanan</a>
+                <a href="#" id="kontakNav"><i class="fas fa-headset"></i> Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="success-card">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h1 style="color:#2F7336;">✅ Pembayaran Berhasil</h1>
+            <p style="margin:15px 0; font-size:1.2rem;">Siapkan dana sesuai total pesanan Anda</p>
+            <div class="btn-group">
+                <a href="beranda.html" class="btn-sukses"><i class="fas fa-home"></i> Selesai</a>
+                <a href="pesanan.html" class="btn-sukses btn-sukses-outline"><i class="fas fa-clipboard-list"></i> Lihat Daftar Pesanan Anda</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER LENGKAP -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo"><h3>Sembako Rani</h3><p>Toko Keluarga Terpercaya</p></div>
+            <div class="footer-social">
+                <a href="https://instagram.com/sembakorani" target="_blank" class="social-icon ig"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://tiktok.com/@sembakorani" target="_blank" class="social-icon tt"><i class="fab fa-tiktok"></i> TikTok</a>
+                <a href="https://wa.me/6281288881234" target="_blank" class="social-icon wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+            <div class="footer-links">
+                <a href="beranda.html">Beranda</a> | <a href="produk.html">Produk</a> | <a href="keranjang.html">Keranjang</a> | <a href="pesanan.html">Pesanan</a>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2026 Sembako Rani - Toko Sembako Terpercaya Se-Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('footerKontak')?.addEventListener('click', function(e) {
+            e.preventDefault();
+            alert("📞 Hubungi Kami:\nTelepon/WA: 0812-8888-1234\nEmail: cs@sembakorani.com");
+        });
+    </script>
+</body>
+</html>

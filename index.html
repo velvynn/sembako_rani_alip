@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sembako Rani</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-icon">
+                <i class="fas fa-store"></i>
+            </div>
+            <h1>Sembako Rani</h1>
+            <p class="login-subtitle">Toko Keluarga Terpercaya</p>
+            <div class="input-group">
+                <label><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" id="loginEmail" placeholder="Masukkan email" value="user@sembako.com">
+            </div>
+            <div class="input-group">
+                <label><i class="fas fa-lock"></i> Password</label>
+                <input type="password" id="loginPass" placeholder="Masukkan password" value="123456">
+            </div>
+            <button onclick="handleLogin()" class="btn-login">
+                <i class="fas fa-arrow-right-to-bracket"></i> Masuk
+            </button>
+            <p class="demo-note">✨ Demo: Klik Masuk langsung ke Beranda</p>
+        </div>
+    </div>
+    
+    <!-- FOOTER LENGKAP -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>Sembako Rani</h3>
+                <p>Toko Keluarga Terpercaya</p>
+            </div>
+            
+            <div class="footer-social">
+                <a href="https://www.instagram.com/rnimhrn_?igsh=Mm1mMXR2NGd3MnVl" target="_blank" class="social-icon ig">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+                <a href="https://tiktok.com/@sembakorani" target="_blank" class="social-icon tt">
+                    <i class="fab fa-tiktok"></i> TikTok
+                </a>
+                <a href="https://wa.me/6281288881234" target="_blank" class="social-icon wa">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+            
+            <div class="footer-links">
+                <a href="beranda.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="keranjang.html">Keranjang</a>
+                <a href="pesanan.html">Pesanan</a>
+                <a href="#" id="footerKontak">Kontak</a>
+            </div>
+            
+            <div class="footer-contact-info">
+                <p><i class="fas fa-phone"></i> +62 812-8888-1234</p>
+                <p><i class="fas fa-envelope"></i> cs@sembakorani.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>© 2026 Sembako Rani - Toko Sembako Terpercaya Se-Indonesia</p>
+                <p style="margin-top:5px;">Melayani kebutuhan harian keluarga dengan harga terbaik</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('footerKontak')?.addEventListener('click', function(e) {
+            e.preventDefault();
+            alert("📞 Hubungi Kami:\nTelepon/WA: 0812-8888-1234\nEmail: cs@sembakorani.com\nInstagram: @sembakorani\nTikTok: @sembakorani\n🕒 Senin-Minggu: 08.00 - 20.00");
+        });
+    </script>
+</body>
+</html>
